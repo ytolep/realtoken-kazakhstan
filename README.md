@@ -1,36 +1,129 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏠 RealToken Kazakhstan
 
-## Getting Started
+Платформа для токенизации недвижимости на блокчейне Solana. Позволяет разделить недвижимость на квадратные метры и торговать ими как NFT токенами.
 
-First, run the development server:
+## 🚀 Особенности
 
+- **Токенизация недвижимости**: Каждый квадратный метр недвижимости становится отдельным NFT токеном
+- **Иерархическая структура**: Здание → Квартира → Квадратный метр
+- **Маркетплейс**: Торговля частичными NFT токенами
+- **Профиль инвестора**: Управление портфелем недвижимости
+- **Phantom Wallet**: Интеграция с кошельком Solana
+
+## 🛠 Технологии
+
+- **Frontend**: Next.js 14, React, TypeScript
+- **Стилизация**: Tailwind CSS
+- **Блокчейн**: Solana, @solana/web3.js
+- **Кошелек**: Phantom Wallet Adapter
+- **UI компоненты**: Lucide React, Custom Components
+
+## 📦 Установка
+
+1. Клонируйте репозиторий:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/yourusername/realtoken-kazakhstan.git
+cd realtoken-kazakhstan
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Установите зависимости:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Запустите проект:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Откройте [http://localhost:3000](http://localhost:3000) в браузере
 
-## Learn More
+## 🏗 Структура проекта
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/                    # Next.js App Router
+│   ├── page.tsx           # Главная страница
+│   ├── marketplace/       # Маркетплейс
+│   ├── profile/           # Профиль пользователя
+│   └── create-apartment/  # Создание квартиры
+├── components/            # React компоненты
+│   ├── ui/               # UI компоненты
+│   ├── WalletButton.tsx  # Кнопка подключения кошелька
+│   └── UserProfile.tsx   # Профиль пользователя
+├── contexts/             # React контексты
+│   └── WalletContext.tsx # Контекст кошелька
+├── lib/                  # Утилиты
+│   ├── solana.ts         # Solana функции
+│   └── utils.ts          # Общие утилиты
+└── types/                # TypeScript типы
+    └── index.ts          # Определения типов
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎯 Функциональность
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Главная страница
+- Подключение Phantom кошелька
+- Обзор платформы
+- Навигация по разделам
 
-## Deploy on Vercel
+### Маркетплейс
+- Просмотр доступных NFT токенов
+- Покупка квадратных метров
+- Фильтрация и поиск
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Профиль пользователя
+- Просмотр портфеля недвижимости
+- Управление квадратными метрами
+- История транзакций
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔧 Разработка
+
+### Доступные команды
+
+```bash
+npm run dev          # Запуск в режиме разработки
+npm run build        # Сборка для продакшена
+npm run start        # Запуск продакшен сборки
+npm run lint         # Проверка кода линтером
+```
+
+### Структура NFT
+
+- **Здание**: NFT коллекция
+- **Квартира**: Подколлекция здания
+- **Квадратный метр**: Индивидуальный NFT токен
+
+## 📱 Скриншоты
+
+![Главная страница](screenshots/main-page.png)
+![Маркетплейс](screenshots/marketplace.png)
+![Профиль](screenshots/profile.png)
+
+## 🤝 Вклад в проект
+
+1. Форкните репозиторий
+2. Создайте ветку для новой функции (`git checkout -b feature/amazing-feature`)
+3. Зафиксируйте изменения (`git commit -m 'Add amazing feature'`)
+4. Отправьте в ветку (`git push origin feature/amazing-feature`)
+5. Откройте Pull Request
+
+## 📄 Лицензия
+
+Этот проект лицензирован под MIT License - см. файл [LICENSE](LICENSE) для деталей.
+
+## 📞 Контакты
+
+- **Проект**: [RealToken Kazakhstan](https://github.com/yourusername/realtoken-kazakhstan)
+- **Issues**: [GitHub Issues](https://github.com/yourusername/realtoken-kazakhstan/issues)
+
+## 🙏 Благодарности
+
+- [Solana](https://solana.com/) - Блокчейн платформа
+- [Next.js](https://nextjs.org/) - React фреймворк
+- [Tailwind CSS](https://tailwindcss.com/) - CSS фреймворк
+- [Phantom](https://phantom.app/) - Solana кошелек
+
+---
+
+**© 2025 RealToken Kazakhstan. Powered by Solana.**
